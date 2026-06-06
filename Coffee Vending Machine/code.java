@@ -36,7 +36,7 @@ public class code {
     }
 
     private static void displayMenu() {
-        System.out.println("Welcome to Arnab'sCoffee Vending Machine");
+        System.out.println("Welcome to Arnab kar's Coffee Vending Machine");
         System.out.println("1. Buy coffee");
         System.out.println("2. View stock");
         System.out.println("3. Refill stock");
