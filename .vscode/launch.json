@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch Coffee Vending Machine",
+      "request": "launch",
+      "mainClass": "code",
+      "cwd": "${workspaceFolder}/Coffee Vending Machine",
+      "classPaths": ["${workspaceFolder}/Coffee Vending Machine"]
+    }
+  ]
+}
